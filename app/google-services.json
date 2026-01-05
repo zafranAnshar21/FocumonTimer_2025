@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "342881385644",
+    "project_id": "focumontimer",
+    "storage_bucket": "focumontimer.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:342881385644:android:349947479e7b5c3f417309",
+        "android_client_info": {
+          "package_name": "com.example.focumontimer"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCu3MvC3zHeHvg5oHw2B6kw89yzCc4O9HE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
